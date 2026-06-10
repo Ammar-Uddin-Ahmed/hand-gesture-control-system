@@ -8,3 +8,4 @@ js/*.js
 !js/state.js
 !js/movement.js
 !js/ui.js
+!js/gestures.js
