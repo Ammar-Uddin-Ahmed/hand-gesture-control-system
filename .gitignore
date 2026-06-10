@@ -1,0 +1,5 @@
+# ignore all JS files except camera.js
+js/*.js
+
+# but allow camera.js
+!js/camera.js

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>XYZ System</title>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+  <script src="js/camera.js"></script>
+
+  <link rel="stylesheet" href="css/gesture-ui.css" />
+</head>
+
+<body>
+
+  <div id="menu" style="text-align: center;">
+
+    <h1 style="margin-bottom: 10px;">+
+      Welcome
+    </h1>
+
+    <p style="margin-bottom: 40px; opacity: 0.7;">
+      Control the browser using hand tracking
+    </p>
+
+    <button onclick="startHandTracking()" class="mode-button">
+      ✋ Start Hand Tracking
+    </button>
+  </div>
+
+  <div id="cameraView" style="display:none; text-align:center;">
+    <h2>Hand Tracking Active</h2>
+    <h4 style="opacity: 0.7;">☝️ Point with your index finger to control the cursor</h4>
+
+    <video id="video" style="display:block;" autoplay playsinline></video>
+
+    <canvas id="overlay" style="position: absolute;top: 0;left: 0;pointer-events: none; z-index: 9999;"></canvas>
+  </div>
+  <button type="button" class="hover-target" style="display:none;" onclick="console.log('BUTTON CLICKED'); closeCamera();" id="close">X Close Camera</button>
+</body>
+</html>
