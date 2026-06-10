@@ -4,3 +4,7 @@ js/*.js
 # but allow these files
 !js/camera.js
 !js/hands.js
+!js/main.js
+!js/state.js
+!js/movement.js
+!js/ui.js
