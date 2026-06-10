@@ -16,33 +16,69 @@
   <script src="js/gestures.js"></script>
 
   <link rel="stylesheet" href="css/gesture-ui.css" />
+  <link rel="stylesheet" href="css/form.css" />
 </head>
 
 <body>
 
-  <div id="menu" style="text-align: center;">
+  <div id="menu">
 
-    <h1 style="margin-bottom: 10px;">
-      Welcome
-    </h1>
+    <h1>Welcome</h1>
 
-    <p style="margin-bottom: 40px; opacity: 0.7;">
-      Control the browser using hand tracking
-    </p>
+    <p>Control the browser using hand tracking</p>
 
     <button onclick="startHandTracking()" class="mode-button">
       ✋ Start Hand Tracking
     </button>
   </div>
 
-  <div id="cameraView" style="display:none; text-align:center;">
+  <div id="cameraView">
     <h2>Hand Tracking Active</h2>
-    <h4 style="opacity: 0.7;">☝️ Point with your index finger to control the cursor</h4>
+    <h4>☝️ Point with your index finger to control the cursor</h4>
 
-    <video id="video" style="display:block;" autoplay playsinline></video>
+    <form id="testForm">
 
-    <canvas id="overlay" style="position: absolute;top: 0;left: 0;pointer-events: none; z-index: 9999;"></canvas>
+      <div class="form-group">
+        <label>Category</label><br>
+      
+        <div class="custom-dropdown">
+      
+          <div class="dropdown-selected">
+            Technology
+          </div>
+      
+          <div class="dropdown-options">
+            <div class="dropdown-option">Technology</div>
+            <div class="dropdown-option">Sports</div>
+            <div class="dropdown-option">Business</div>
+          </div>
+      
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Name</label><br>
+        <input type="text" placeholder="Enter name" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label><input type="radio" name="gender" value="male">Male</label>
+        <label class="radio-spacing"><input type="radio" name="gender" value="female">Female</label>
+      </div>
+
+      <div class="form-group">
+        <label><input type="checkbox">Accept Terms & Conditions</label>
+      </div>
+
+      <button type="submit" id="submit" class="mode-button hover-target form-submit-btn">Submit</button>
+    </form>
+
+    <video id="video" autoplay playsinline></video>
+
+    <canvas id="overlay"></canvas>
   </div>
-  <button type="button" class="hover-target" style="display:none;" onclick="console.log('BUTTON CLICKED'); closeCamera();" id="close">X Close Camera</button>
+  <button type="button" class="hover-target close-btn" onclick="console.log('BUTTON CLICKED'); closeCamera();" id="close">
+    X Close Camera
+  </button>
 </body>
 </html>
