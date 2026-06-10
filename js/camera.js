@@ -15,6 +15,7 @@ async function startCamera() {
           });
           const video = document.getElementById("video");
           video.srcObject = stream;
+          video.onloadeddata = () => { initHandTracking(video); }
       } catch (error) {
           alert("Camera permission denied or not available");
           console.error(error);
