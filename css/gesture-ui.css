@@ -67,6 +67,11 @@ body {
   background: linear-gradient(135deg, #2c2c2c, #3b3b3b);
   box-shadow: 0 8px 20px rgba(0,0,0,0.35);
 }
+#submit.hovered {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #2c2c2c, #3b3b3b);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
 #video {
   display:none;
 }
@@ -79,6 +84,16 @@ body {
 }
 .close-btn {
   display: none;
+}
+
+#gestureCursor {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 99999;
+    pointer-events: none;
+    font-size: 28px;
+    color: white;
 }
 
 
