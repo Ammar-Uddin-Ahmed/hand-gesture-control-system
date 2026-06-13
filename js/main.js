@@ -29,10 +29,14 @@ function onResults(results) {
 
      const isPinching = pinchDistance < 0.05;
 
-     updateMovement(index, isPinching, isHandOpen);
-     
+    updateMovement(index, isPinching, isHandOpen);
+    updateSlider();
     checkHover(state.smoothX, state.smoothY);
     drawDot(state.smoothX, state.smoothY);
 
     handlePinch(isPinching);
+
+    if (state.draggingSlider && isPinching) {
+      updateSliderPosition(state.draggingSlider);
+    }
   }
