@@ -7,6 +7,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
   <script src="js/camera.js"></script>
   <script src="js/hands.js"></script>
   <script src="js/state.js"></script>
@@ -14,6 +16,7 @@
   <script src="js/movement.js"></script>
   <script src="js/main.js"></script>
   <script src="js/gestures.js"></script>
+  <script src="js/dropdown.js"></script>
 
   <link rel="stylesheet" href="css/gesture-ui.css" />
   <link rel="stylesheet" href="css/form.css" />
@@ -36,6 +39,8 @@
     <h2>Hand Tracking Active</h2>
     <h4>☝️ Point with your index finger to control the cursor</h4>
 
+    <div id="gestureCursor"><i class="fa-solid fa-hand-pointer"></i></div>
+
     <form id="testForm">
 
       <div class="form-group">
@@ -43,14 +48,14 @@
       
         <div class="custom-dropdown">
       
-          <div class="dropdown-selected">
+          <div class="dropdown-selected hover-target">
             Technology
           </div>
       
           <div class="dropdown-options">
-            <div class="dropdown-option">Technology</div>
-            <div class="dropdown-option">Sports</div>
-            <div class="dropdown-option">Business</div>
+            <div class="dropdown-option hover-target">Technology</div>
+            <div class="dropdown-option hover-target">Sports</div>
+            <div class="dropdown-option hover-target">Business</div>
           </div>
       
         </div>
@@ -58,7 +63,7 @@
 
       <div class="form-group">
         <label>Name</label><br>
-        <input type="text" placeholder="Enter name" class="form-input">
+        <input type="text" placeholder="Enter name" class="form-input hover-target">
       </div>
 
       <div class="form-group">
@@ -70,6 +75,11 @@
         <label><input type="checkbox">Accept Terms & Conditions</label>
       </div>
 
+      <div class="form-group">
+        <label>Volume</label><br>
+        <input type="range" min="0" max="100" value="50" class="form-slider hover-target">
+      </div>
+
       <button type="submit" id="submit" class="mode-button hover-target form-submit-btn">Submit</button>
     </form>
 
@@ -77,8 +87,6 @@
 
     <canvas id="overlay"></canvas>
   </div>
-  <button type="button" class="hover-target close-btn" onclick="console.log('BUTTON CLICKED'); closeCamera();" id="close">
-    X Close Camera
-  </button>
+  <button type="button" class="hover-target close-btn" onclick="console.log('BUTTON CLICKED'); closeCamera();" id="close">X Close Camera</button>
 </body>
 </html>
