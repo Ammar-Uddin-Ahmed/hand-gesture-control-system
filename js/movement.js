@@ -1,5 +1,5 @@
 function updateMovement(index, isPinching, isHandOpen) {
-   if (!isHandOpen || isPinching) {
+   if (!isHandOpen) {
     return;
    }
 
@@ -13,4 +13,6 @@ function updateMovement(index, isPinching, isHandOpen) {
         
     state.smoothX += (x - state.smoothX) * 0.2;
     state.smoothY += (y - state.smoothY) * 0.2;
+
+    console.log(state.smoothX);
 }
