@@ -41,6 +41,10 @@
     padding:10px; 
     cursor:pointer;
 }
+.dropdown-selected.hovered,
+.dropdown-option.hovered {
+    background: #3b3b3b;
+}
 .form-input {
     width:100%;
     padding:10px;
@@ -57,4 +61,19 @@
 .form-submit-btn {
     width:100%;
     margin-bottom:0;
+}
+.form-input.hovered {
+  outline: 1px solid rgba(255, 255, 255, 0.5);
+}
+.form-input:focus {
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+}
+
+.form-slider {
+    width: 100%;
+    margin-top: 5px;
+    cursor: pointer;
+}
+.form-slider.hovered::-webkit-slider-thumb {
+    transform: scale(1.2);
 }
