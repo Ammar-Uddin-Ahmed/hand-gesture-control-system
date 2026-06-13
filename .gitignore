@@ -9,3 +9,4 @@ js/*.js
 !js/movement.js
 !js/ui.js
 !js/gestures.js
+!js/dropdown.js
